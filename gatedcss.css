@@ -1,0 +1,277 @@
+/* HTML gated project css styling */
+
+/* imported fonts */
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+
+@font-face {
+	font-family: "lemon_milk";
+	src: url("fonts/lemon_milk/LEMONMILK-Regular.otf");
+}
+
+
+@font-face {
+	font-family: "lemon_milk";
+	src: url("fonts/lemon_milk/LEMONMILK-Bold.otf");
+}
+
+@font-face {
+	font-family: "lemon_milk";
+	src: url("fonts/lemon_milk/LEMONMILK-Medium.otf");
+}
+
+
+
+/* Supposed to be white (part of the whole theme) */
+body{
+	background: white;
+	font-family: "Mulish", sans-serif;
+	font-weight: 500;
+}
+
+/* Header (White claw name and logo) this is for the border and position */
+header {
+	border: 5px solid #000000; /* border */
+	grid-column: span 4; /* goes across all columns */
+	text-align: center; /* aligning to center */
+	padding-bottom: 30px; /* padding to seperate */
+	font-family: "lemon_milk", sans-serif;
+	font-weight: bold;
+}
+
+/* White claw header logo */
+h1 img {
+	position: relative; /* stays in position if scroll */
+	top: 10px;
+	right: 580px;
+	display: inline; /* keeps on line */
+}
+
+/* Nav */
+nav {
+	border: 3px solid #000000;
+	grid-column: span 4;
+	margin-top: 5px;
+	margin-bottom: 10px;
+	font-family: "lemon_milk", sans-serif;
+}
+
+/* Home page first image */
+#mangoimage {
+	grid-column: span 2;
+	margin-left: 10px;
+}
+
+/* text for home page first image */
+#pi{
+	grid-column: span 2;
+	text-align: center;
+	margin-left: 30px;
+	margin-right: 50px;
+	margin-top: 170px;
+}
+
+#pi h2 {
+	font-family: "lemon_milk", sans-serif;
+	font-weight: bold;
+}
+
+/* All Clawtail Flavours with images */
+#clawflav {
+	grid-column: span 4;
+	text-align: center;
+	border: 2px solid #000000;
+	margin-right: 11px;
+	margin-top: 1px;
+	font-family: "lemon_milk", sans-serif;
+	font-weight: bold;
+	font-size: 1.2em;
+	margin-left: -2px;
+}
+
+/* Size for can images */
+#clawflav img{
+	width: 250px;
+}
+
+/* styles grablife image before the footer on the home page*/
+#grab {
+	text-align: center;
+	grid-column: span 4;
+	border: 2px solid #000000;
+	margin-top: 15px;
+	margin-bottom: 15px;
+	margin-right: 11px;
+	margin-left: -2px;
+}
+
+/* Footer */
+footer{
+	background: #000000;
+	padding-left: 20px;
+	padding-top: 5px;
+	padding-bottom: 20px;
+	grid-column: span 4;
+	text-align: center;
+	color: white;
+	font-family: "lemon_milk", sans-serif;
+}
+
+/* styling them not like a list and positioning them beside each other on each page*/
+.nav-links {
+  display: flex; /* positioning each part of nav beside each other on each page */
+  list-style: none; /* changing nav so it isnt in a list */
+}
+
+/* space in between each part of the nav (home, features etc.) */
+.nav-links li {
+  margin-left: 30px;
+}
+
+/* text colour, size and background for each part of the nav */
+.nav-links a {
+  color: #f2f2f2; /* colour of text */
+  font-size: 16px;
+  padding: 8px 16px;
+  background: #000000; /* background behind nav text */
+
+}
+
+/* background colour change when hovering over nav parts */
+.nav-links a:hover {
+  background-color: #555; 
+  color: #fff;
+
+}
+
+/* makes a grid on the main part of the webpage */
+#container {
+	width: auto;
+	margin: 0 auto;
+	border: 2px solid #3f315a;
+	background: white;
+	display: grid; /* creates grid */
+	grid-template-columns: auto auto auto auto; /* columns */
+	grid-template-rows: auto auto auto auto; /* rows */
+
+}
+
+/* styling the setlzer drinks section on the features page */
+.seltzer{
+	grid-column: span 4;
+	text-align: center;
+	margin-bottom: 10px;
+	border: 2px solid #000000;
+	font-family: "lemon_milk", sans-serif;
+	font-weight: lighter;
+}
+
+/* styling the clawtail drinks section on the features page */
+.clawtail{
+	grid-column: span 4;
+	text-align: center;
+	border: 2px solid #000000;
+	margin-bottom: 10px;
+	font-family: "lemon_milk", sans-serif;
+	font-weight: lighter;
+}
+
+/* styling the non-alcohalic drinks section on the features page */
+.nonalc{
+	grid-column: span 4;
+	text-align: center;
+	border: 2px solid #000000;
+	font-family: "lemon_milk", sans-serif;
+	font-weight: lighter;
+}
+
+/* styling the section with the lady carrying drinks on the features page */
+.lady {
+	grid-column: span 2;
+	text-align: left;
+	margin-left: 10px;
+}
+
+/* styles the story and moves it beside the image of the lady carrying the drinks */
+.story {
+	grid-column: span 2;
+	text-align: left;
+	margin-left: 50px;
+	margin-right: 50px;
+	margin-top: 90px;
+}
+
+/* changes the story sections heading font */
+.story h1{
+	font-family: "lemon_milk", sans-serif;
+	font-weight: bold; 
+}
+
+/* styles the grab life by the claw image on the features page */
+.grablife {
+	grid-column: span 4;
+	text-align: center;
+	margin-right: 15px;
+	border: 0.5px solid #000000;
+}
+
+/* styles the form on the order page */
+#form {
+	text-align: center;
+	font-weight: 700;
+	width: 100%;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+}
+
+/* styles the form so it is mor spaced out v */
+#formname {
+	margin-bottom: 15px;
+	margin-top: 15px;
+}
+
+#formphone {
+	margin-bottom: 15px;
+}
+
+#formaddress {
+	margin-bottom: 15px;
+}
+
+#delivery {
+	margin-bottom: 15px;
+}
+
+#cases {
+	margin-bottom: 15px;
+}
+
+#packnumber {
+	margin-bottom: 15px;
+}
+
+#instructions {
+	margin-bottom: 15px;
+}
+
+#packnumber {
+	margin-bottom: 15px;
+}
+
+textarea {
+	margin-top: 15px;
+}
+/* styles the form so it is more spaced out ^ */
+
+/* increases the font size of the headings on the features page our story section */
+#waveofdrinkers {
+	font-size: 1.3em;
+}
+
+/* bolds and italicizes the words the White Claw Wave on the features page */
+.highlight {
+	font-style: italic;
+	font-weight: bold;
+}
+
+

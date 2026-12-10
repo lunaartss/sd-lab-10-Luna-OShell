@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>White Claw</title>
+
+		<!--LINK TO STYLESHEET HERE-->
+		<link href="gatedcss.css" rel="stylesheet" type="text/css">
+
+	</head>
+	<body>
+		<main>
+		<!-- the website logo that redirects to home page -->		
+ 		<header>
+			<h1> 
+				<a href="index.html"> <img src="images/logo.png" 
+				alt="the white claw logo" width="70"></a>
+
+				WHITE CLAW
+			</h1>
+		</header>
+
+		
+		<!-- nav to different pages -->
+		<nav class="navbar">
+			<ul class="nav-links">
+				<li><a href="index.html">Home</a></li>
+				<li><a href="features.html">Features</a></li>
+				<li><a href="order.html">Order</a> </li>
+				
+			</ul>
+		</nav>
+
+		
+
+		<img src="images/order.jpg" alt="photo of people hanging out laughing" width="1494">
+
+		<hr>
+
+		<div id="form">
+		<!-- form -->
+		<h2>Order your drinks!</h2>
+	
+
+		<form action="index.html" method="get">
+			
+			<p>
+				<label>Name:
+				<input type="text" name="customer" required style= "width: 400px;" id="formname"> *required
+				</label>
+			</p>
+
+			<p>
+				<label>Phone:
+				<input type="tel" name="phone" required style= "width: 400px;" id="formphone"> *required
+
+				</label>
+			</p>
+
+			<p>
+				<label>
+						Address:
+						<input type="text" name="address" required style= "width: 400px;" id="formaddress"> *required
+				</label>
+			</p>
+
+				
+			 	<fieldset>
+				<legend>Your Order</legend>
+				<br>
+
+
+			<label>For Pick Up <input type="radio" name="service" value="pickup"> </label>
+			<label>For Delivery <input type="radio" name="service" value="deliver" id="delivery"> </label>
+			<br>
+
+
+		<br>
+		<label>Cases
+			<select name="cases" id="cases">
+				<option value="s">Clawtail Variety Pack</option>
+				<option value="m">Seltzer variety Pack</option>
+				<option value="l">Zero Proof Variety Pack</option>
+			</select>
+		</label>
+			
+		<p>
+			<label>12 pack <input type="checkbox" name="top1" value="12"> </label>
+			<label>4 pack <input type="checkbox" name="top2" value="4" id="packnumber"> </label>
+		</p>
+
+		<p>
+			<label for="instructions">Extra Delivery Instructions (optional) </label>
+		</p>
+
+		<textarea id="instructions" name="instructions" rows="5" cols="30" style= "width: 400px;"></textarea>
+		
+		
+
+		<p>
+			<input type="submit" value="Send your order!" id="submit">
+		</p>
+		
+		
+		</fieldset>
+
+		</form>
+		</div>
+
+		<hr>
+
+		<!-- bottom of page with contact info -->
+	<footer>
+		<h2>
+			#WHITECLAWCANADA
+		</h2>
+
+		<br>
+
+		<p>
+		Contact us: whiteclawcanada@gmail.com
+		</p>
+
+		<br>
+
+		<a href="index.html"> <img src="images/logofooter.png" 
+				alt="the white claw logo" width="100"></a>
+	</footer>
+
+	
+		</main>
+	</body>
+</html>
